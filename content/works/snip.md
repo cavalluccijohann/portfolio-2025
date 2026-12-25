@@ -1,7 +1,7 @@
 ---
 title: Snip
 description: Free screenshot app for macOS that captures, annotates, records and copies text, without an account or a cloud.
-url: https://snip-mac.vercel.app
+url: https://snip.johanncvl.com
 date: 2026-12-24
 year: 2026
 image: /assets/works/snip/cover.webp
@@ -78,7 +78,7 @@ Next: have Apple notarize the app, so macOS no longer shows a warning the first 
 
 ---
 
-<a href="https://snip-mac.vercel.app" target="_blank" class="flex items-center space-x-2">
+<a href="https://snip.johanncvl.com" target="_blank" class="flex items-center space-x-2">
   <svg width="24" height="24" viewBox="22 22 156 156" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><path d="M22 63V65A43 43 0 0 1 65 22H121A3 3 0 0 1 124 25V63A3 3 0 0 1 121 66H25A3 3 0 0 1 22 63Z"/><path transform="rotate(90 100 100)" d="M22 63V65A43 43 0 0 1 65 22H121A3 3 0 0 1 124 25V63A3 3 0 0 1 121 66H25A3 3 0 0 1 22 63Z"/><path transform="rotate(180 100 100)" d="M22 63V65A43 43 0 0 1 65 22H121A3 3 0 0 1 124 25V63A3 3 0 0 1 121 66H25A3 3 0 0 1 22 63Z"/><path transform="rotate(270 100 100)" d="M22 63V65A43 43 0 0 1 65 22H121A3 3 0 0 1 124 25V63A3 3 0 0 1 121 66H25A3 3 0 0 1 22 63Z"/></svg>
   <span>Try and download Snip</span>
 </a>
