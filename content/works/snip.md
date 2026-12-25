@@ -1,7 +1,7 @@
 ---
 title: Snip
 description: Free screenshot app for macOS that captures, annotates, records and copies text, without an account or a cloud.
-url: https://snip-mac.vercel.app
+url: https://snip.johanncvl.com
 date: 2026-12-24
 year: 2026
 image: /assets/works/snip/cover.webp
@@ -22,7 +22,7 @@ authors:
     avatar:
       src: https://avatars.githubusercontent.com/u/72015679?v=4
       alt: Johann Cavallucci
-contextPreview: "Solo side project by Johann in 2026: Snip, a free native macOS screenshot app with area, window, fullscreen and scrolling capture, screen recording, an annotation editor, on-device text recognition and a local history. Built in Swift with SwiftUI, AppKit, ScreenCaptureKit and Vision, with no third-party dependency and no network access, plus an interactive landing page with a WebGL sea. Useful for questions about native macOS development, privacy-first tools, product design and interactive web pages."
+contextPreview: "Solo side project by Johann in 2026: Snip, a free native macOS screenshot app with area, window, fullscreen and scrolling capture, screen recording, an annotation editor, on-device text recognition and a local history. Built in Swift with SwiftUI, AppKit, ScreenCaptureKit and Vision, with no third-party dependency and no network access except to check for updates, plus an interactive landing page with a WebGL sea. Useful for questions about native macOS development, privacy-first tools, product design and interactive web pages."
 ---
 
 ## The Concept
@@ -54,9 +54,10 @@ The goal is to stay out of the way. After a capture, a small preview waits in th
 | **Carbon Hot Keys** | Global shortcuts that work from any app |
 | **HTML, CSS & JavaScript** | Landing page, without a framework or a build step |
 | **WebGL** | The sea on the landing page, drawn live by a shader |
-| **Vercel** | Hosting of the page and of the app download |
+| **Vercel** | Hosting of the landing page |
+| **GitHub Releases** | Hosting of the app download and of its updates |
 
-The app contains no networking code. Captures, edits and history are plain files on the Mac.
+The app only goes online for updates: once a day it asks GitHub whether a new version exists, and this can be turned off. It never sends captures or usage data. Captures, edits and history are plain files on the Mac.
 
 The landing page works like the app: you can capture the sea, annotate the result and copy the text of a ticket before downloading anything. The time of day changes as you scroll.
 
@@ -71,14 +72,14 @@ The landing page works like the app: you can capture the sea, annotate the resul
 - **Scrolling capture:** overlapping frames have to be matched and stitched into one image without repeating or losing a line.
 - **The first text recognition:** macOS needs up to a minute to prepare its model on a new install. Snip now does it in the background at launch.
 
-## Conclusion and Next Steps
+## Conclusion
 Snip started as a tool for myself. It is now free for anyone with an Apple silicon Mac on macOS 15 or later.
 
-Next: have Apple notarize the app, so macOS no longer shows a warning the first time it opens.
+Apple notarizes each version, so macOS no longer blocks the app the first time it opens. New versions install from Snip itself.
 
 ---
 
-<a href="https://snip-mac.vercel.app" target="_blank" class="flex items-center space-x-2">
+<a href="https://snip.johanncvl.com" target="_blank" class="flex items-center space-x-2">
   <svg width="24" height="24" viewBox="22 22 156 156" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><path d="M22 63V65A43 43 0 0 1 65 22H121A3 3 0 0 1 124 25V63A3 3 0 0 1 121 66H25A3 3 0 0 1 22 63Z"/><path transform="rotate(90 100 100)" d="M22 63V65A43 43 0 0 1 65 22H121A3 3 0 0 1 124 25V63A3 3 0 0 1 121 66H25A3 3 0 0 1 22 63Z"/><path transform="rotate(180 100 100)" d="M22 63V65A43 43 0 0 1 65 22H121A3 3 0 0 1 124 25V63A3 3 0 0 1 121 66H25A3 3 0 0 1 22 63Z"/><path transform="rotate(270 100 100)" d="M22 63V65A43 43 0 0 1 65 22H121A3 3 0 0 1 124 25V63A3 3 0 0 1 121 66H25A3 3 0 0 1 22 63Z"/></svg>
   <span>Try and download Snip</span>
 </a>
