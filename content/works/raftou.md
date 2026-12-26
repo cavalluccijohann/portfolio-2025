@@ -1,6 +1,6 @@
 ---
 title: Raftou - Mobile Game
-description: Mobile game available on Android and iOS. Play with friends or as a couple anytime, anywhere.
+description: Mobile dare game available on iOS, coming soon to Android. Play with friends or as a couple anytime, anywhere.
 url: https://www.raftou.com/
 date: 2026-03-23
 year: 2026
@@ -23,7 +23,7 @@ authors:
     avatar:
       src: https://avatars.githubusercontent.com/u/72015679?v=4
       alt: Johann Cavallucci
-contextPreview: Solo end-to-end mobile game product built by Johann in 2026, from concept to App Store release, combining game design, product strategy, and full-stack execution. Covers React Native/Expo architecture, real-time multiplayer backend (Socket.io, Hono), auth, dual database approach (MongoDB + PostgreSQL), CI/CD with EAS, and complete ownership of UI/UX, deployment, and go-to-market assets. Useful for questions about mobile development, real-time systems, product building from A to Z, technical leadership in solo projects, and large-scope delivery across engineering, design, and operations.
+contextPreview: Solo end-to-end mobile game product built by Johann in 2026, from concept to App Store release and a full 2.0 redesign, combining game design, product strategy, and full-stack execution. Covers React Native/Expo architecture, real-time multiplayer backend (Socket.io, Hono), auth, dual database approach (MongoDB + PostgreSQL), CI/CD with EAS, and complete ownership of UI/UX, deployment, and go-to-market assets. Useful for questions about mobile development, real-time systems, product building from A to Z, technical leadership in solo projects, and large-scope delivery across engineering, design, and operations.
 ---
 
 ## The Concept
@@ -45,9 +45,17 @@ Today, Raftou offers many features:
 - **Strategy:** The ability to counter an attack using the special "Reverse" card.
 - **Longevity:** "Ongoing" games that can last up to 1 year.
 
-And new features are already under development...
+## Version 2.0: a Full Redesign
+In December 2026, I released Raftou 2.0 on the App Store, with a brand new design across the whole app:
+- **A mascot:** a little red devil who follows the player from screen to screen.
+- **Redesigned cards:** you can tilt them, and the light follows your finger.
+- **A real podium:** at the end of the game, with the group's daredevil and its chicken.
+- **One-tap rematch:** same players, same settings.
+- **Clearer notifications:** so you never miss a challenge.
 
-![image](/assets/works/raftou/screenShoots.webp)
+I also rebuilt the [landing page](https://www.raftou.com) to match: the same cards and mascot as the app, with animations driven by scrolling and touch.
+
+![Four Raftou 2.0 screens: the mascot with incoming challenges, building a deck, creating a card and choosing a target](/assets/works/raftou/screenShoots.webp)
 
 ## Technical Stack & Architecture
 
@@ -58,7 +66,7 @@ And new features are already under development...
 | **Hono & Zod** | Creation of the ultra-fast Backend API and data validation |
 | **Tailwind CSS** | Design integration and component styling |
 | **EAS (Expo)** | CI/CD, build management, and store deployment |
-| **Nuxt 3** | Creation of the showcase Landing Page and SEO optimization |
+| **Nuxt 4** | Creation of the showcase Landing Page and SEO optimization |
 | **Better Auth** | Secure player authentication management |
 | **Socket.io** | Real-time management for multiplayer interactions |
 | **Resend** | Management and sending of transactional emails |
